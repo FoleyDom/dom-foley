@@ -22,7 +22,7 @@
     "next": "16.4.6",
     "radix-ui": "^1.10.1",
     "react": "19.3.1",
-    "react-dom": "19.2.8",
+    "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
     "shadcn": "^4.24.1",
