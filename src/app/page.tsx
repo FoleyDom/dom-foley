@@ -42,7 +42,7 @@ export default async function Home() {
 
           <p className="m-0 max-w-130 text-[18px] leading-[1.6] text-pretty text-muted-foreground">
             I&apos;m Dom — a full-stack engineer who ships code and understands what it runs on. I build web products end to end: React/Next.js frontends, typed PHP/Laravel and Node.js APIs, and
-            the CI/CD-driven Docker + AWS infrastructure that deploys them — 5 years in, most of it on a high-traffic e-commerce platform, plus independent open-source work on the side.
+            the CI/CD-driven Docker + AWS infrastructure that deploys them — 4.5 years in, most of it on a high-traffic e-commerce platform, plus independent open-source work on the side.
           </p>
 
           <div className="mt-1.5 flex flex-wrap items-center gap-3">

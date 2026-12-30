@@ -31,7 +31,7 @@ export default async function Home() {
 
           <p className="m-0 max-w-130 text-[18px] leading-[1.6] text-pretty text-muted-foreground">
             I&apos;m Dom — I build web products end to end: React/Next.js frontends, typed APIs, and
-            the CI/CD + infrastructure that deploys them. 5 years across high-traffic e-commerce platforms and solo open-source contributions.
+            the CI/CD + infrastructure that deploys them. 4.5 years across high-traffic e-commerce platforms and solo open-source contributions.
           </p>
 
           <div className="mt-1.5 flex flex-wrap items-center gap-3">
